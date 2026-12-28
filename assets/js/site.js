@@ -8,16 +8,25 @@
     ['community.html', 'Events'],
     ['arghya.html', 'Arghya']
   ];
+
   const page = location.pathname.split('/').pop() || 'index.html';
   const links = NAV.map(([href, label]) =>
-    `<a href="${href}"${href === page ? ' aria-current="page"' : ''}>${label}</a>`).join('');
+    `<a href="${href}"${href === page ? ' aria-current="page"' : ''}>${label}</a>`
+  ).join('');
 
   const header = `
 <header class="site-header">
-  <img src="assets/images/header-logo.png"
-     alt="Jin Shasan Prabhavna Sangh, Jain Youth Karnal"
-     class="header-logo">
-  <nav>${links}</nav>
+  <a href="index.html" class="header-brand" aria-label="Jain Youth Karnal home">
+    <img
+      src="assets/images/header-logo.png"
+      alt=""
+      class="header-logo">
+    <span class="header-brand-text">
+      <strong>Jain Youth Karnal</strong>
+      <small>Jin Shasan Prabhavna Sangh</small>
+    </span>
+  </a>
+  <nav aria-label="Main navigation">${links}</nav>
 </header>`;
 
   const footer = `
@@ -80,7 +89,6 @@
       <a href="mailto:jainyouthkarnal@gmail.com?subject=I%20want%20to%20join" class="footer-join">Join Us</a>
 
       <div class="footer-socials">
-
         <a
           class="footer-social"
           href="https://www.instagram.com/jainyouth.karnal/"
@@ -129,7 +137,6 @@
             <b>jainyouthkarnal@gmail.com</b>
           </span>
         </a>
-
       </div>
     </div>
   </div>
@@ -150,10 +157,4 @@
 
   document.getElementById('site-header').outerHTML = header;
   document.getElementById('site-footer').outerHTML = `${jainFlagBar}${footer}`;
-
-  // If logo.png is missing, show the logo from favicon.svg instead.
-  document.querySelectorAll('img[src="assets/logo.png"]').forEach(img => {
-    img.onerror = () => { img.onerror = null; img.src = 'assets/favicon.svg'; img.classList.add('logo-fallback'); };
-    img.src = 'assets/logo.png';
-  });
 })();
