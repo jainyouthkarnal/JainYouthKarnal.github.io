@@ -45,6 +45,10 @@
     text-decoration: none;
 }
 
+.button:hover {
+    background: #17533f;
+}
+
 .hero-photo {
     flex: 1 1 320px;
     max-width: 480px;
@@ -55,6 +59,61 @@
     border: 3px solid #a57c2c;
     border-radius: 999px 999px 16px 16px;
     margin: 0 auto;
+}
+
+
+/* =========================================
+   JAIN VALUES MARQUEE
+========================================= */
+
+.values-marquee {
+    overflow: hidden;
+    width: 100%;
+    background: #0a2e24;
+    color: #fff;
+    padding: 16px 0;
+    white-space: nowrap;
+    box-sizing: border-box;
+}
+
+.marquee-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: values-scroll 35s linear infinite;
+    will-change: transform;
+}
+
+.marquee-track span {
+    flex-shrink: 0;
+    padding: 0 35px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+/* Pause when hovered */
+.values-marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+@keyframes values-scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none;
+        will-change: auto;
+    }
 }
 
 
@@ -250,6 +309,10 @@
 
 @media (max-width: 900px) {
 
+    .hero h1 {
+        font-size: 56px;
+    }
+
     .values {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -265,12 +328,32 @@
 
     /* Hero */
 
+    .hero {
+        padding: 36px 6%;
+        gap: 32px;
+    }
+
     .hero h1 {
         font-size: 44px;
     }
 
     .hero .tagline {
         font-size: 23px;
+    }
+
+    /* Jain Values Marquee */
+
+    .values-marquee {
+        padding: 13px 0;
+    }
+
+    .marquee-track span {
+        font-size: 14px;
+        padding: 0 24px;
+    }
+
+    .marquee-track {
+        animation-duration: 28s;
     }
 
     /* Mandir */
