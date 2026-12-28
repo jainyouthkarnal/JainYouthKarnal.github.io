@@ -1,0 +1,7 @@
+/* Events page only */
+.event{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;background:#17372e;color:#fff;border-radius:16px;padding:24px 28px}
+.event h3{font-size:24px}
+.event button{min-height:44px;padding:0 28px;border:0;border-radius:22px;background:#f5b800;color:#0a2e24;font:600 16px 'DM Sans',sans-serif}
+.page h2{font-size:32px}
+.photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.photo-grid div{width:100%;aspect-ratio:1/1;background:#e3e8e2;display:flex;align-items:center;justify-content:center}

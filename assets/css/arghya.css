@@ -1,0 +1,22 @@
+/* Arghya page only */
+main{--green:#145640;--ink:#182b25;--muted:#64736b;--line:#e3e6e2;--serif:'Cormorant Garamond',serif}
+.arghya-intro{max-width:850px}
+.arghya-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 24px}
+.arghya-count{color:var(--muted);font-size:.9rem}
+.arghya-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.arghya-card{background:#fffdf8;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(12,59,46,.04);min-width:0;text-align:center}
+.arghya-card h2{font-family:var(--serif);font-size:1.25rem;line-height:1.5;color:var(--green);margin:0 0 8px}
+.arghya-verse{font-family:"Noto Serif Devanagari",serif;font-size:1.03rem;line-height:2.05;white-space:pre-line;color:var(--ink);overflow-wrap:anywhere}
+.arghya-mantra{border-top:1px solid var(--line);margin-top:16px;padding-top:14px;font-family:"Noto Serif Devanagari",serif;font-size:.97rem;line-height:1.9;overflow-wrap:anywhere;color:#8c6727}
+.arghya-card .roman{font-family:"DM Sans",sans-serif;line-height:1.9;font-size:.98rem;white-space:pre-line}
+.lang-content[hidden]{display:none!important}
+.arghya-nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.arghya-nav a{display:inline-flex;align-items:center;justify-content:center;border:1px solid #0b4938;border-radius:999px;padding:10px 18px;text-decoration:none;background:#145640;color:#fffdf8;font-size:.92rem;font-weight:700;box-shadow:0 4px 12px rgba(12,59,46,.14);transition:all .2s ease}
+.arghya-nav a:hover{background:#0b3f30;transform:translateY(-2px);box-shadow:0 7px 16px rgba(12,59,46,.22)}
+.page-footer-nav{display:flex;justify-content:space-between;align-items:center;padding:32px 0 10px}
+.back-to-learn{display:inline-flex;align-items:center;color:var(--green);font-weight:700;text-decoration:none}
+@media(max-width:760px){.arghya-grid{grid-template-columns:1fr}.arghya-card{padding:18px}}
+
+.lang-switch{display:flex;gap:6px;margin-top:18px}
+.site-lang{border:1px solid #d8ded9;background:#fff;color:#0a2e24;border-radius:999px;padding:8px 16px;font:600 14px 'DM Sans',sans-serif;cursor:pointer}
+.site-lang[aria-pressed="true"]{background:#0a2e24;color:#fff}

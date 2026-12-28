@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jain Calendar &amp; Panchang | Jain Youth Karnal</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/footer.css">
+<link rel="stylesheet" href="assets/css/calendar.css">
+</head>
+<body class="site">
+<div id="site-header"></div>
+
+<main class="cal">
+  <div class="cal-head">
+    <div><h1>Jain Calendar &amp; Panchang</h1></div>
+    <div class="cal-nav"><button type="button" id="cal-prev" aria-label="Previous month">‹</button><strong id="cal-month" aria-live="polite"></strong><button type="button" id="cal-next" aria-label="Next month">›</button></div>
+  </div>
+  <p class="cal-intro">Jain festivals, Tirthankara Kalyanaks, tithis, vrat and community events in one place.</p>
+  <section class="cal-filters" aria-label="Filter calendar categories">
+    <h2>Show event categories</h2>
+    <div id="cal-filters" class="cal-filter-list"></div>
+  </section>
+  <div class="cal-week" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+  <div id="cal-grid" class="cal-grid" aria-label="Monthly calendar"></div>
+  <section id="cal-details" class="cal-details" aria-live="polite"><p class="cal-empty">Select an event to see its details.</p></section>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/tithi-data.js"></script>
+<script src="assets/js/calendar.js"></script>
+<script src="assets/js/petals.js"></script>
+</body>
+</html>
