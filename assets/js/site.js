@@ -14,7 +14,7 @@
     `<a href="${href}"${href === page ? ' aria-current="page"' : ''}>${label}</a>`
   ).join('');
 
-  const header = `
+const header = `
 <header class="site-header">
   <a href="index.html" class="header-brand" aria-label="Jain Youth Karnal home">
     <img
@@ -27,7 +27,10 @@
     </span>
   </a>
   <nav aria-label="Main navigation">${links}</nav>
-</header>`;
+</header>
+
+<div class="jain-flag-bar" aria-hidden="true"></div>
+`;
 
   const footer = `
 <footer class="footer">
