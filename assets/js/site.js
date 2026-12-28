@@ -6,7 +6,7 @@
     ['calendar.html', 'Calendar'],
     ['trips.html', 'Trips'],
     ['community.html', 'Events'],
-    ['arghya.html', 'Arghya &amp; Stotras']
+    ['arghya.html', 'Arghya']
   ];
   const page = location.pathname.split('/').pop() || 'index.html';
   const links = NAV.map(([href, label]) =>
@@ -69,7 +69,7 @@
         <a href="community.html">Community</a>
         <a href="calendar.html">Calendar</a>
         <a href="trips.html">Monthly Trips</a>
-        <a href="arghya.html">Arghya &amp; Stotras</a>
+        <a href="arghya.html">Arghya</a>
       </nav>
     </div>
     <div class="footer-connect">
@@ -136,8 +136,18 @@
   </div>
 </footer>`;
 
+  // Five-colour Jain flag-inspired accent above the shared footer.
+  const jainFlagBar = `
+<div class="jain-flag-bar" aria-hidden="true">
+  <span class="jain-flag-bar__segment jain-flag-bar__segment--red"></span>
+  <span class="jain-flag-bar__segment jain-flag-bar__segment--yellow"></span>
+  <span class="jain-flag-bar__segment jain-flag-bar__segment--white"></span>
+  <span class="jain-flag-bar__segment jain-flag-bar__segment--green"></span>
+  <span class="jain-flag-bar__segment jain-flag-bar__segment--blue"></span>
+</div>`;
+
   document.getElementById('site-header').outerHTML = header;
-  document.getElementById('site-footer').outerHTML = footer;
+  document.getElementById('site-footer').outerHTML = `${jainFlagBar}${footer}`;
 
   // If logo.png is missing, show the logo from favicon.svg instead.
   document.querySelectorAll('img[src="logo.png"]').forEach(img => {
