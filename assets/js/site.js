@@ -150,8 +150,8 @@
   document.getElementById('site-footer').outerHTML = `${jainFlagBar}${footer}`;
 
   // If logo.png is missing, show the logo from favicon.svg instead.
-  document.querySelectorAll('img[src="logo.png"]').forEach(img => {
-    img.onerror = () => { img.onerror = null; img.src = 'favicon.svg'; img.classList.add('logo-fallback'); };
-    img.src = 'logo.png';
+  document.querySelectorAll('img[src="assets/logo.png"]').forEach(img => {
+    img.onerror = () => { img.onerror = null; img.src = 'assets/favicon.svg'; img.classList.add('logo-fallback'); };
+    img.src = 'assets/logo.png';
   });
 })();
