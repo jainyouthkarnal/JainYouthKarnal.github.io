@@ -117,7 +117,7 @@
 
         <a
           class="footer-social footer-email"
-          href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jainyouthkarnal@gmail.com"
+          href="mailto:jainyouthkarnal@gmail.com"
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Email Jain Youth Karnal">
