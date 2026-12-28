@@ -6,26 +6,26 @@ window.eventsData = [
   {
     category: "Panchkalyanak 2026",
     folder: "panchkalyanak-2026",
-    imageCount: 5
+    imageCount: 0
   },
   {
     category: "Daslakshan 2026",
     folder: "daslakshan-2026",
-    imageCount: 5
+    imageCount: 0
   },
   {
     category: "Bhajan Sandhya",
     folder: "bhajan-sandhya",
-    imageCount: 5
+    imageCount: 0
   },
   {
     category: "Youth Events",
     folder: "youth-events",
-    imageCount: 5
+    imageCount: 1
   },
   {
     category: "Prakshal",
     folder: "prakshal",
-    imageCount: 5
+    imageCount: 1
   }
 ];
