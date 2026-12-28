@@ -35,7 +35,7 @@
     <div class="footer-identity">
       <div class="footer-brand">
         <img
-          src="logo.png"
+          src="assets/images/footer-logo.png"
           alt="Jin Shasan Prabhavna Sangh - Jain Youth Karnal"
           class="footer-logo"
         >
