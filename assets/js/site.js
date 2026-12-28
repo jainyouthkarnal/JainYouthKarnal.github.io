@@ -4,8 +4,8 @@
   const NAV = [
     ['index.html', 'Home'],
     ['calendar.html', 'Calendar'],
-    ['trips.html', 'Trip Gallery'],
-    ['events.html', 'Events'],
+    ['trips.html', 'Trips'],
+    ['community.html', 'Events'],
     ['arghya.html', 'Arghya &amp; Stotras']
   ];
   const page = location.pathname.split('/').pop() || 'index.html';

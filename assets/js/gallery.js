@@ -1,4 +1,4 @@
-// Pinterest-style trip gallery. Trips come from trips-data.js.
+// Pinterest-style Trips. Trips come from trips-data.js.
 // Photos are found automatically: assets/trips/<folder>/1.jpg, 2.jpg, ...
 (() => {
   const EXTENSIONS = ['jpg', 'jpeg', 'png', 'webp', 'JPG'];
