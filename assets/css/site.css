@@ -1,33 +1,116 @@
+
 /* Shared by index, calendar, trips and events */
 
 /* Base */
-body{margin:0;overflow-x:hidden}
-body.site{min-height:100vh;display:flex;flex-direction:column;background:#fbfaf6;color:#182b25;font:17px/1.6 'DM Sans',sans-serif}
-a{color:#0a2e24}
-a:hover{color:#8a4b00}
-h1,h2,h3{font-family:'Cormorant Garamond',serif;margin:0;line-height:1.15}
-h1{font-size:clamp(40px,7vw,72px)}
-p{margin:0}
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+body.site {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #fbfaf6;
+    color: #182b25;
+    font: 17px/1.6 'DM Sans', sans-serif;
+}
+
+a { color: #0a2e24; }
+a:hover { color: #8a4b00; }
+
+h1, h2, h3 {
+    font-family: 'Cormorant Garamond', serif;
+    margin: 0;
+    line-height: 1.15;
+}
+
+h1 { font-size: clamp(40px, 7vw, 72px); }
+p { margin: 0; }
 
 /* Header */
-.site-header{background:#0a2e24;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding:12px 6%}
-.site-header img{height:88px}
-.site-header nav{display:flex;flex-wrap:wrap;gap:28px}
-.site-header nav a{color:#fff;text-decoration:none;padding:12px 0}
+.site-header {
+    background: #0a2e24;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 6%;
+}
 
-/* Page section */
-.page{padding:56px 6%;display:flex;flex-direction:column;gap:28px}
-.page-title{display:flex;flex-direction:column;gap:12px}
+.site-header img {
+    height: 88px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
 
-/* Falling petals (petals.js) */
-.petal{position:fixed;top:-20px;width:16px;height:10px;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#f7d9c4,#d99ab5);opacity:.7;pointer-events:none;z-index:20;animation:fall linear infinite}
-@keyframes fall{to{transform:translate(80px,105vh) rotate(540deg)}}
-@media(prefers-reduced-motion:reduce){.petal{display:none}}
+.site-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
 
-.logo-fallback{background:#fffdf8;border-radius:50%;padding:4px;object-fit:contain}
-.site-header .logo-fallback{width:88px;box-sizing:border-box}
-.footer .footer-logo.logo-fallback{max-width:220px;aspect-ratio:1;border-radius:50%;padding:12px}
+.site-header nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 0;
+}
 
+/* Footer Logo */
+.footer .footer-logo {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* Legacy Logo Fallback */
+.logo-fallback {
+    background: #fffdf8;
+    border-radius: 50%;
+    padding: 4px;
+    object-fit: contain;
+}
+
+/* Page Section */
+.page {
+    padding: 56px 6%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.page-title {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Falling Petals (petals.js) */
+.petal {
+    position: fixed;
+    top: -20px;
+    width: 16px;
+    height: 10px;
+    border-radius: 100% 0 100% 0;
+    background: linear-gradient(135deg, #f7d9c4, #d99ab5);
+    opacity: .7;
+    pointer-events: none;
+    z-index: 20;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translate(80px, 105vh) rotate(540deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .petal { display: none; }
+}
 
 /* Quick Access Cards */
 #quick-access .tiles {
@@ -46,7 +129,6 @@ p{margin:0}
     text-decoration: none;
 }
 
-/* Consistent image dimensions */
 #quick-access .tiles img {
     width: 100%;
     height: 220px;
@@ -57,7 +139,6 @@ p{margin:0}
     border-radius: 12px;
 }
 
-/* Consistent text spacing */
 #quick-access .tiles h3 {
     margin: 14px 0 6px;
 }
@@ -66,7 +147,7 @@ p{margin:0}
     display: block;
 }
 
-/* Responsive layout */
+/* Responsive Layout */
 @media (max-width: 768px) {
     #quick-access .tiles {
         grid-template-columns: repeat(2, minmax(0, 1fr));

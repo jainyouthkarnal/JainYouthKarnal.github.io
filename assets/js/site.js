@@ -14,7 +14,9 @@
 
   const header = `
 <header class="site-header">
-  <img src="logo.png" alt="Jin Shasan Prabhavna Sangh, Jain Youth Karnal">
+  <img src="assets/images/header-logo.png"
+     alt="Jin Shasan Prabhavna Sangh, Jain Youth Karnal"
+     class="header-logo">
   <nav>${links}</nav>
 </header>`;
 
